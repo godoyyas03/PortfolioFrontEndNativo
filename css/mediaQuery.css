@@ -1,0 +1,286 @@
+/* Arquivo CSS com funções de responsividade */
+
+/* Resolução 320px até 568px: Celulares de resolução baixa! */
+/* Resolução 568px até 768px: Celulares de resolução alta! */
+/* Resolução 768px até 992px: Resolução para Tablet! */
+/* Resolução 992px/998px: Resolução para Notebooks e Desktops */
+
+
+/* Função de responsividade Mobile */
+@media screen and (min-width: 1230px) {
+    .gridProjects {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        justify-items: center;
+    }
+
+    .cardProjects {
+        margin-bottom: 2rem;
+    }
+}
+
+@media screen and (min-width: 998px) and (max-width: 1230px) {
+    .gridProjects {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        justify-items: center;
+    }
+
+    .cardProjects {
+        margin-bottom: 2rem;
+    }
+
+    .alignTextContact {
+        padding: 0.4rem 1rem;
+    }
+}
+
+@media screen and (min-width: 998px) {
+    .menuMobile {
+        display: none;
+    }
+
+    .gridBanner {
+        display: grid;
+        grid-template-columns: 50% 50%;
+    }
+
+
+    .boxContact {
+        padding-top: 2.2rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .infoCopy {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 998px) {
+    .gridProjects {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        justify-items: center;
+    }
+
+    .cardProjects {
+        margin-bottom: 2rem;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .bntPortfolio {
+        /* height: 25vh; */
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .imgBanner {
+        width: 100%;
+        max-width: 360px;
+        border-radius: 50%;
+        margin: 2.4rem 0rem;
+        transition: transform .2s;
+    }
+
+    .imgBanner:hover {
+        transform: scale(1.1);
+    }
+
+    .iconRS {
+        display: flex;
+        justify-content: center;
+        gap: 5rem;
+    }
+}
+
+@media screen and (min-width: 568px) and (max-width: 768px) {
+    .gridProjects {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-items: center;
+    }
+
+    .cardProjects {
+        margin-bottom: 2rem;
+    }
+
+    .alignTextContact {
+        padding: 0.4rem 1rem;
+    }
+}
+
+@media screen and (min-width: 568px) {
+    .linkGitHub, .linkLinkedin{
+        height: 60px;
+        padding: 1.6rem 0.6rem;
+        margin: 4px;
+        text-decoration: none;
+        font-size: 2.4rem;
+        font-family: var(--font-montserrat-3);
+        color: var(--cor-preto);
+        border-radius: 6px;
+        background-color: var(--cor-branco);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform .1s;
+        border: 3.8px var(--cor-laranja) solid;
+    }
+
+    .titleBanner{
+        padding: 3rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        cursor: default;
+    }    
+}
+
+/* Função de responsividade Mobile */
+@media screen and (max-width: 998px) {
+    .menuDesktop {
+        display: none;
+    }
+
+    .menuMobile {
+        padding-right: 1rem;
+        text-transform: uppercase;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .menuOne {
+        width: 100%;
+        text-align: center;
+        left: -140%;
+        top: -15px;
+        padding: 4rem 0rem;
+        position: absolute;
+        background-color: var(--cor-laranja);
+        transition: 0.3s;
+        /* display: flex; */
+    }
+
+    .menuOne.active {
+        left: 0;
+    }
+
+    .nav-item {
+        margin: 16px 0;
+    }
+
+    .linkMenuMobile {
+        text-decoration: none;
+        color: var(--cor-branco);
+    }
+
+    .bar {
+        display: block;
+        width: 28px;
+        height: 3px;
+        border-radius: 2px;
+        margin: 5px auto;
+        background-color: var(--cor-preto);
+        transition: all 0.3s ease-in-out;
+    }
+
+    .hamburguer {
+        cursor: pointer;
+        display: block;
+    }
+
+    /* nth-child - este comando pertence a uma serie de outros comandos para efeitos e movimentações! */
+    /* Muinto utilizado para manipular posições de elementoS no HTML do CSS */
+    .hamburguer.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburguer.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .hamburguer.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* .bntPortfolio{
+    display: flex;
+    flex-direction: column;
+} */
+
+    .boxContact {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .iconRS {
+        display: flex;
+        justify-content: center;
+        gap: 0.2rem;
+    }
+
+    .imgBanner {
+        width: 85%;
+        max-width: 360px;
+        border-radius: 50%;
+        margin: 2.4rem 0rem;
+        transition: transform .2s;
+    }
+
+    .imgBanner:hover {
+        transform: scale(1.1);
+    }
+}
+
+@media screen and (max-width: 568px) {
+    .titleBanner{
+        padding: 0.6rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        cursor: default;
+    }
+
+    .linkGitHub, .linkLinkedin{
+        height: 60px;
+        padding: 0.2rem 0.4rem;
+        margin-top: 0.4rem;
+        text-decoration: none;
+        font-size: 3rem;
+        font-family: var(--font-montserrat-3);
+        color: var(--cor-preto);
+        border-radius: 6px;
+        background-color: var(--cor-branco);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform .1s;
+        border: 3.8px var(--cor-laranja) solid;
+    }
+
+    .imgBanner {
+        padding: 0px 12px;
+    }
+
+    .gridProjects {
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .cardProjects {
+        margin-bottom: 2rem;
+    }
+
+    .alignTextContact {
+        padding: 0.4rem 1rem;
+    }
+}

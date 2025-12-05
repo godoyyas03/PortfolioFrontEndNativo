@@ -1,0 +1,23 @@
+ /* Importações de camadas CSS */
+
+@import url(./fonts.css);
+ 
+ /* Variáveis CSS para projetos */
+
+ :root{
+    --cor-preto: #000000;
+    --cor-cinza: #808080;
+    --cor-branco: #ffffff;
+    --cor-vermelho: #ff0000;
+    --cor-tomate: #ff6347;
+    --cor-laranja: #ffa500;
+    --cor-amarelo: #ffff00;
+    --cor-verde: #008000;
+    --cor-azul: #0000ff;
+
+    --font-montserrat-1: Montserrat-Light;
+    --font-montserrat-2: Montserrat-Regular;
+    --font-montserrat-3: Montserrat-Medium;
+    --font-montserrat-4: Montserrat-Bold;
+    --font-montserrat-5: Montserrat-Black;
+ }
